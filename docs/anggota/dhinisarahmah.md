@@ -1,3 +1,3 @@
-| Nama | NIM | Akun GitHub |
-|---|---|---|---|
-| Dhinisa Rahmah | 240131021 | @dhinisarahmah |
+Nama panggilan: Ica
+Peran dalam tim: Ketua
+Ingin dipelajari: menulis Dockerfile
