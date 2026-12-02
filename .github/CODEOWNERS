@@ -1,0 +1,11 @@
+# CODEOWNERS - pemilik kode antrean-kampus
+# Pola terakhir yang cocok paling berlaku.
+
+# Bawaan: seluruh repositori diulas ketua tim
+*                    @dhinisarahmah
+
+# Dokumentasi anggota: boleh diulas ketua atau penanggung jawab dokumentasi
+/docs/               @dhinisarahmah @levenderraniya
+
+# Berkas konfigurasi tim hanya diulas ketua
+/.github/            @dhinisarahmah
