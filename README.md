@@ -1,4 +1,5 @@
 # Layanan Antrean Kampus
+Status: kerangka awal
 Proyek mata kuliah TI3510 Dasar-Dasar DevOps dan Otomasi
 ## Apa ini
 Aplikasi web sederhana untuk mengelola antrean layanan kampus.
